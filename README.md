@@ -4,7 +4,7 @@ Sitio de Geovanny Rivas, fotógrafo de bodas, parejas y quinceañeras en Nicarag
 
 ## Inicio rápido
 
-Necesitas Node.js 22.18 o posterior y npm.
+Necesitas Node.js 24.x y npm. Vercel usa esa misma versión principal para compilar el sitio.
 
 ```bash
 npm ci
@@ -49,12 +49,12 @@ Los paquetes conservan los importes publicados en [el sitio original](https://ge
 
 Importa este repositorio desde Vercel y selecciona **Next.js** como framework. Usa la raíz del repositorio y el comando de compilación `npm run build`. El sitio funciona sin variables de entorno.
 
-La [CLI oficial de Vercel](https://vercel.com/docs/cli) está incluida como dependencia de desarrollo. Desde la raíz, puedes verificarla y publicar una vista previa con estos comandos:
+La [CLI oficial de Vercel](https://vercel.com/docs/cli) se ejecuta bajo demanda desde la raíz del proyecto. Los comandos a continuación usan la versión 69.0.0 para comprobar la instalación, iniciar sesión y publicar una vista previa.
 
 ```bash
-npm exec -- vercel --version
-npm exec -- vercel login
-npm exec -- vercel deploy
+npm run vercel -- --version
+npm run vercel -- login
+npm run vercel -- deploy
 ```
 
-Usa `npm exec -- vercel deploy --prod` cuando quieras publicar la versión de producción. Si las galerías se migran a otro alojamiento, actualiza las referencias de las fotos ampliadas antes de apagar Pixieset.
+Usa `npm run vercel -- deploy --prod` cuando quieras publicar la versión de producción. Si las galerías se migran a otro alojamiento, actualiza las referencias de las fotos ampliadas antes de apagar Pixieset.
