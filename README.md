@@ -19,7 +19,7 @@ npm run build
 npm start
 ```
 
-En desarrollo, Next.js actualiza el sitio cuando guardas cambios. Reinicia el servidor después de instalar o actualizar dependencias. La compilación de producción sirve la versión compilada sin actualizaciones automáticas al editar archivos.
+En desarrollo, Next.js actualiza el sitio cuando guardas cambios. Los archivos de desarrollo usan un prefijo propio para evitar reutilizar archivos de otros proyectos abiertos en localhost. Reinicia el servidor después de instalar o actualizar dependencias. La compilación de producción sirve la versión compilada sin actualizaciones automáticas al editar archivos.
 
 ## Rutas
 

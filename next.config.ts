@@ -1,4 +1,5 @@
 import type { NextConfig } from 'next'
+import { PHASE_DEVELOPMENT_SERVER } from 'next/constants'
 
 const config: NextConfig = {
   outputFileTracingRoot: process.cwd(),
@@ -22,4 +23,10 @@ const config: NextConfig = {
   },
 }
 
-export default config
+export default function nextConfig(phase: string): NextConfig {
+  if (phase === PHASE_DEVELOPMENT_SERVER) {
+    return { ...config, assetPrefix: '/_geovanny-dev' }
+  }
+
+  return config
+}
