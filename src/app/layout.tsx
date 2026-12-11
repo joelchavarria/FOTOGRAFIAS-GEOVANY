@@ -4,7 +4,6 @@ import '@fontsource-variable/cormorant-garamond/wght-italic.css'
 import '@fontsource-variable/inter'
 import { MotionProvider } from '@/components/motion-provider'
 import { SiteFooter, SiteHeader } from '@/components/site'
-import { SkipToContent } from '@/components/skip-to-content'
 import { homePhotos, photoUrl } from '@/lib/photos'
 import './globals.css'
 
@@ -26,10 +25,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="es-NI">
       <body>
-        <SkipToContent />
-        <SiteHeader />
-        <main id="contenido" tabIndex={-1}><MotionProvider>{children}</MotionProvider></main>
-        <SiteFooter />
+        <MotionProvider>
+          <SiteHeader />
+          <main id="contenido" tabIndex={-1}>{children}</main>
+          <SiteFooter />
+        </MotionProvider>
       </body>
     </html>
   )
