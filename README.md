@@ -4,7 +4,7 @@ Sitio de Geovanny Rivas, fotógrafo de bodas, parejas y quinceañeras en Nicarag
 
 ## Inicio rápido
 
-Necesitas Node.js 24.x y npm. Vercel usa esa misma versión principal para compilar el sitio.
+Usa Node.js 24.x o 26.x y npm. El proyecto está configurado en Vercel para compilar con Node.js 26.x.
 
 ```bash
 npm ci
